@@ -1,0 +1,221 @@
+RAMAYANAM • VIDYAYATRA + VANRAKSHA + MITHILA + VANAGAMAN
+Third-party notices and production credits
+
+Shri Ram Ji • Gurukul 2
+Adapted from the local Tripo PBR asset 8c0f0b5a-8ea2-40f7-a927-d7be85ff60e0. The original model and textures remain subject to the creator’s applicable licence and are excluded from the CC0 credits. Verify redistribution and competition rights before sharing. This edition includes a reduced mesh, 15-joint rig, grip and palm morphs, three sets of body proportions, procedural poses and bow. The three brothers are fitted
+variants of the same licensed base with new shapes, colours and reduced detail
+for distant views. The six additional pupils are creative background characters.
+
+Other character geometry
+Derived from MakeHuman Community base.obj and Asian male child, young, old and female young, old shape targets. Assets released under CC0. The custom skeleton, garments, head ornaments, motion and skin shader are part of this game.
+https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Environment maps and surface textures • Poly Haven, CC0
+https://polyhaven.com/a/kiara_1_dawn
+https://polyhaven.com/a/monastery_stone_floor
+https://polyhaven.com/a/red_sandstone_wall
+https://polyhaven.com/a/grass_path_2
+https://polyhaven.com/a/bark_brown_02
+https://polyhaven.com/a/dry_ground_01
+https://polyhaven.com/a/rocky_terrain_02
+https://polyhaven.com/license
+
+The separate menu illustration, foliage and decorative fabric, carvings, lattice and straw materials were generated with OpenAI ImageGen. Original instrumental score generated with OpenAI Sound. Effects use Web Audio. Texts and sources are identified in the in-game reading room.
+
+THREE.JS
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+NOTO SERIF DEVANAGARI AND NOTO SANS DEVANAGARI
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Vidyayatra • Hindi voice credits
+
+The sixteen chapters and practice menu include 213 Hindi speech clips and 28 Indian English alternatives for chapters XI–XVI, rendered offline with Kokoro-82M through kokoro-onnx. The dialogue uses Hindi voices with direction for pronunciation, pitch and pace. The game contains the rendered speech. Some pronunciation and emphasis may sound synthetic.
+https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+https://github.com/thewh1teagle/kokoro-onnx
+The archery effects, three short battle reactions, forest, chariot crash, wingbeat and animal call effects were created with OpenAI Sound. The animal sounds are designed effects. No user microphone recordings are bundled.
+
+Bala Kanda • Literary references
+The lessons are creative exercises, not a reconstruction of a historical curriculum or a literal itinerary. The Sanskrit excerpts are narration or dialogue from the epic, not invocation formulas.
+https://valmikiramayan.net/utf8/baala/sarga18/balaroman18.htm
+https://www.valmikiramayan.net/utf8/baala/sarga22/balaitrans22.htm
+https://www.valmikiramayan.net/utf8/baala/sarga27/balaroman27.htm
+https://www.valmikiramayan.net/utf8/baala/sarga26/balaroman26.htm
+https://valmikiramayan.net/utf8/baala/sarga30/balaroman30.htm
+https://itihasa.io/ramayana/1/22
+https://itihasa.io/ramayana/1/28
+https://path.vrindopnishad.in/grantha/ramcharitmanas/bal-kand
+
+SARAYU EDITION  /  Journey atlas
+Physical relief from Natural Earth I with Shaded Relief and Water, 1:50m, cropped for the journey view. Natural Earth data is public domain.
+https://www.naturalearthdata.com/downloads/50m-raster-data/50m-natural-earth-1/
+https://www.naturalearthdata.com/about/terms-of-use/
+Geographical references
+https://ayodhya.nic.in/about-district/
+https://buxar.nic.in/history/
+https://www.incredibleindia.gov.in/en/karnataka/hampi
+The routes, sites of study, exercises and conversations are artistic interpretations. No claim about historical borders, exact ancient locations or literal words from scripture is intended.
+
+
+Chapter III • Mithila
+Story references in the Valmiki Ramayana, Bala Kanda
+https://valmikiramayan.net/utf8/baala/sarga45/balaroman45.htm
+https://valmikiramayan.net/utf8/baala/sarga49/balaroman49.htm
+https://valmikiramayan.net/utf8/baala/sarga67/balaroman67.htm
+https://valmikiramayan.net/utf8/baala/sarga73/balaroman73.htm
+The river course, terrain, route distances, controls and dialogue are creative interpretations. The journey and wedding rites are condensed. The Mithila cast uses variations of the game's existing models.
+
+Mithila • Story and staging
+The order of the exchange with Bhagwan Parashuram Ji and the messengers follows the Ramcharitmanas, Bala Kanda. In the Valmiki Ramayana the meeting occurs later. The three staged attempts, gallery, timing and four hearths are dramatic choices. Each short circuit represents a longer ceremony. The dialogue is adapted for the game.
+https://www.ancientknowledge.in/hi/ramcharitmanas/1/53/
+https://www.ancientknowledge.in/hi/ramcharitmanas/1/54/
+
+Family dialogue uses familiar terms of address in Hindi. These lines are adaptations. See Valmiki Ramayana, Ayodhya Kanda 4 and 25, Bala Kanda 67, and Yuddha Kanda 59.
+
+Chapter IV • Vanagaman
+The return to Ayodhya, the succession proposal and the departure draw on Bala Kanda 77 and Ayodhya Kanda 2, 18, 19 and 46. The edge of the city and the riverbank are separate settings. Distances and time are compressed. The houses and riverbank are original 3D settings. See Katha.md for references and staging details.
+
+Chapters V–XVI • Chitrakoot to Lanka
+The new vanara, animal, forest and antagonist meshes are original procedural artwork or variations on the existing rigs. Narrative references and deviations are documented in Katha.md.
+
+Jatayu Ji and Sampati Ji in Chapters VII, IX and XII
+Mice-Eagle.zip, supplied by the developer, includes raptors.js. This game uses its animated vulture, including the two wing skeletons, feathers, talons and ground poses. The accompanying license for Three.js follows.
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Flight sound
+Wing sound from Turkey Vulture in Gainesville, FL (1996), G. McGrane. Public domain. Short filtered and faded extract from vulture.bin in the supplied animalfx.zip. The sound is used for the flight effect.
+https://commons.wikimedia.org/wiki/File:Turkey_Vulture.ogg
