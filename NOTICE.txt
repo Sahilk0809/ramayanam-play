@@ -141,11 +141,13 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
-Vidyayatra • Hindi voice credits
+Dialogue voices • elevenlabs.io
+Viraj – Energetic, Clear Narrator
+Reet – Mahabharata Narration Voice
+213 Hindi recordings for Hindi and Hinglish, plus 28 Indian English recordings for chapters XI–XVI.
+Generated on the ElevenLabs free plan for non-commercial use.
+https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform
 
-The sixteen chapters and practice menu include 213 Hindi speech clips and 28 Indian English alternatives for chapters XI–XVI, rendered offline with Kokoro-82M through kokoro-onnx. The dialogue uses Hindi voices with direction for pronunciation, pitch and pace. The game contains the rendered speech. Some pronunciation and emphasis may sound synthetic.
-https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
-https://github.com/thewh1teagle/kokoro-onnx
 The archery effects, three short battle reactions, forest, chariot crash, wingbeat and animal call effects were created with OpenAI Sound. The animal sounds are designed effects. No user microphone recordings are bundled.
 
 Bala Kanda • Literary references
